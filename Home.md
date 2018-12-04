@@ -1,1 +1,1 @@
-Welcome to the paxos-paper-zh wiki!
+Welcome to the translation wiki!
